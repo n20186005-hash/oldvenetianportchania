@@ -121,27 +121,68 @@ export default async function LocaleLayout({
             __html: `
               (function() {
                 var GA_ID = 'G-HXM22WWPKP';
+                var disableKey = 'ga-disable-' + GA_ID;
+                var gaScript;
+                var gaReady = false;
+
+                function clearAnalyticsCookies() {
+                  var domain = 'oldvenetianportchania.com';
+                  document.cookie.split(';').forEach(function(cookie) {
+                    var name = cookie.split('=')[0].trim();
+                    if (name !== '_ga' && name.indexOf('_ga_') !== 0) return;
+                    var expired = name + '=; Max-Age=0; Path=/';
+                    document.cookie = expired;
+                    if (location.hostname === domain || location.hostname === 'www.' + domain) {
+                      document.cookie = expired + '; Domain=' + domain;
+                      document.cookie = expired + '; Domain=' + location.hostname;
+                    }
+                  });
+                }
+
                 function loadGA() {
                   if (window.__gaLoaded) return;
                   window.__gaLoaded = true;
-                  var s = document.createElement('script');
-                  s.async = true;
-                  s.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA_ID;
-                  document.head.appendChild(s);
-                  window.dataLayer = window.dataLayer || [];
-                  function gtag() { window.dataLayer.push(arguments); }
-                  window.gtag = gtag;
-                  gtag('js', new Date());
-                  gtag('config', GA_ID);
+                  gaScript = document.createElement('script');
+                  gaScript.async = true;
+                  gaScript.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA_ID;
+                  gaScript.onload = function() { gaReady = true; };
+                  document.head.appendChild(gaScript);
+                  if (!window.gtag) {
+                    window.dataLayer = window.dataLayer || [];
+                    window.gtag = function() { window.dataLayer.push(arguments); };
+                    window.gtag('js', new Date());
+                    window.gtag('config', GA_ID);
+                  }
                 }
+
                 function checkConsent() {
+                  var analyticsAllowed = false;
                   try {
                     var prefs = JSON.parse(localStorage.getItem('cookiePrefs') || '{}');
-                    if (prefs.analytics) loadGA();
+                    analyticsAllowed = Boolean(prefs && prefs.analytics);
                   } catch (e) {}
+
+                  // Update the existing tag before it can send an unload event.
+                  window[disableKey] = !analyticsAllowed;
+                  if (analyticsAllowed) {
+                    loadGA();
+                  } else {
+                    if (gaScript) {
+                      gaScript.remove();
+                      gaScript = null;
+                      if (!gaReady) window.__gaLoaded = false;
+                    }
+                    clearAnalyticsCookies();
+                  }
                 }
                 checkConsent();
                 window.addEventListener('consent-updated', checkConsent);
+                window.addEventListener('storage', function(event) {
+                  if (event.key === 'cookiePrefs' || event.key === null) checkConsent();
+                });
+                window.addEventListener('pageshow', function(event) {
+                  if (event.persisted) checkConsent();
+                });
               })();
             `,
           }}
