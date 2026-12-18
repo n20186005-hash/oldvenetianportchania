@@ -124,6 +124,37 @@ export default async function LocaleLayout({
                 var disableKey = 'ga-disable-' + GA_ID;
                 var gaScript;
                 var gaReady = false;
+                var lastMarketingAllowed;
+
+                function shouldBlockAnalyticsRequest(input) {
+                  // The disable flag also applies to uploads that the tag queued before withdrawal.
+                  if (!window[disableKey]) return false;
+                  try {
+                    var url = new URL(input instanceof Request ? input.url : input, location.href);
+                    var host = url.hostname;
+                    var collector = host === 'google-analytics.com' || host.endsWith('.google-analytics.com') ||
+                      host === 'www.google.com' || host === 'stats.g.doubleclick.net';
+                    return collector && (url.pathname === '/collect' || url.pathname.endsWith('/collect'));
+                  } catch (e) {
+                    return false;
+                  }
+                }
+
+                var browserFetch = window.fetch;
+                window.fetch = function(input, init) {
+                  if (shouldBlockAnalyticsRequest(input)) {
+                    return Promise.resolve(new Response(null, { status: 204 }));
+                  }
+                  return browserFetch.call(window, input, init);
+                };
+
+                if (navigator.sendBeacon) {
+                  var browserBeacon = navigator.sendBeacon.bind(navigator);
+                  navigator.sendBeacon = function(url, data) {
+                    if (shouldBlockAnalyticsRequest(url)) return true;
+                    return browserBeacon(url, data);
+                  };
+                }
 
                 function clearAnalyticsCookies() {
                   var domain = 'oldvenetianportchania.com';
@@ -139,8 +170,20 @@ export default async function LocaleLayout({
                   });
                 }
 
-                function loadGA() {
-                  if (window.__gaLoaded) return;
+                function setMarketingSignals(marketingAllowed) {
+                  if (lastMarketingAllowed === marketingAllowed) return;
+                  lastMarketingAllowed = marketingAllowed;
+                  window.gtag('set', {
+                    allow_ad_personalization_signals: marketingAllowed,
+                    allow_google_signals: marketingAllowed
+                  });
+                }
+
+                function loadGA(marketingAllowed) {
+                  if (window.__gaLoaded) {
+                    setMarketingSignals(marketingAllowed);
+                    return;
+                  }
                   window.__gaLoaded = true;
                   gaScript = document.createElement('script');
                   gaScript.async = true;
@@ -151,21 +194,26 @@ export default async function LocaleLayout({
                     window.dataLayer = window.dataLayer || [];
                     window.gtag = function() { window.dataLayer.push(arguments); };
                     window.gtag('js', new Date());
+                    setMarketingSignals(marketingAllowed);
                     window.gtag('config', GA_ID);
+                  } else {
+                    setMarketingSignals(marketingAllowed);
                   }
                 }
 
                 function checkConsent() {
                   var analyticsAllowed = false;
+                  var marketingAllowed = false;
                   try {
                     var prefs = JSON.parse(localStorage.getItem('cookiePrefs') || '{}');
                     analyticsAllowed = Boolean(prefs && prefs.analytics);
+                    marketingAllowed = Boolean(prefs && prefs.marketing);
                   } catch (e) {}
 
                   // Update the existing tag before it can send an unload event.
                   window[disableKey] = !analyticsAllowed;
                   if (analyticsAllowed) {
-                    loadGA();
+                    loadGA(marketingAllowed);
                   } else {
                     if (gaScript) {
                       gaScript.remove();
