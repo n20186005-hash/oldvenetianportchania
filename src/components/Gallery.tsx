@@ -1,27 +1,28 @@
 'use client';
 
+import Image from 'next/image';
 import { useTranslations, useMessages } from 'next-intl';
 import { useState, useCallback } from 'react';
 
 const photos = [
-  { src: '/gallery/old-venetian-port-of-chania (1).jpg', alt: 'Old Venetian Port of Chania Photo 1' },
-  { src: '/gallery/old-venetian-port-of-chania (2).jpg', alt: 'Old Venetian Port of Chania Photo 2' },
-  { src: '/gallery/old-venetian-port-of-chania (3).jpg', alt: 'Old Venetian Port of Chania Photo 3' },
-  { src: '/gallery/old-venetian-port-of-chania (4).jpg', alt: 'Old Venetian Port of Chania Photo 4' },
-  { src: '/gallery/old-venetian-port-of-chania (5).jpg', alt: 'Old Venetian Port of Chania Photo 5' },
-  { src: '/gallery/old-venetian-port-of-chania (6).jpg', alt: 'Old Venetian Port of Chania Photo 6' },
-  { src: '/gallery/old-venetian-port-of-chania (7).jpg', alt: 'Old Venetian Port of Chania Photo 7' },
-  { src: '/gallery/old-venetian-port-of-chania (8).jpg', alt: 'Old Venetian Port of Chania Photo 8' },
-  { src: '/gallery/old-venetian-port-of-chania (9).jpg', alt: 'Old Venetian Port of Chania Photo 9' },
-  { src: '/gallery/old-venetian-port-of-chania (10).jpg', alt: 'Old Venetian Port of Chania Photo 10' },
-  { src: '/gallery/old-venetian-port-of-chania (11).jpg', alt: 'Old Venetian Port of Chania Photo 11' },
-  { src: '/gallery/old-venetian-port-of-chania (12).jpg', alt: 'Old Venetian Port of Chania Photo 12' },
-  { src: '/gallery/old-venetian-port-of-chania (13).jpg', alt: 'Old Venetian Port of Chania Photo 13' },
-  { src: '/gallery/old-venetian-port-of-chania (14).jpg', alt: 'Old Venetian Port of Chania Photo 14' },
-  { src: '/gallery/old-venetian-port-of-chania (15).jpg', alt: 'Old Venetian Port of Chania Photo 15' },
-  { src: '/gallery/old-venetian-port-of-chania (16).jpg', alt: 'Old Venetian Port of Chania Photo 16' },
-  { src: '/gallery/old-venetian-port-of-chania (17).jpg', alt: 'Old Venetian Port of Chania Photo 17' },
-  { src: '/gallery/old-venetian-port-of-chania (18).jpg', alt: 'Old Venetian Port of Chania Photo 18' },
+  { src: '/gallery/old-venetian-port-of-chania (1).jpg', width: 4032, height: 3024, alt: 'Old Venetian Port of Chania Photo 1' },
+  { src: '/gallery/old-venetian-port-of-chania (2).jpg', width: 4000, height: 3000, alt: 'Old Venetian Port of Chania Photo 2' },
+  { src: '/gallery/old-venetian-port-of-chania (3).jpg', width: 1183, height: 887, alt: 'Old Venetian Port of Chania Photo 3' },
+  { src: '/gallery/old-venetian-port-of-chania (4).jpg', width: 4608, height: 3456, alt: 'Old Venetian Port of Chania Photo 4' },
+  { src: '/gallery/old-venetian-port-of-chania (5).jpg', width: 4000, height: 2250, alt: 'Old Venetian Port of Chania Photo 5' },
+  { src: '/gallery/old-venetian-port-of-chania (6).jpg', width: 4032, height: 3024, alt: 'Old Venetian Port of Chania Photo 6' },
+  { src: '/gallery/old-venetian-port-of-chania (7).jpg', width: 4032, height: 2268, alt: 'Old Venetian Port of Chania Photo 7' },
+  { src: '/gallery/old-venetian-port-of-chania (8).jpg', width: 4900, height: 3264, alt: 'Old Venetian Port of Chania Photo 8' },
+  { src: '/gallery/old-venetian-port-of-chania (9).jpg', width: 2048, height: 1536, alt: 'Old Venetian Port of Chania Photo 9' },
+  { src: '/gallery/old-venetian-port-of-chania (10).jpg', width: 4032, height: 1908, alt: 'Old Venetian Port of Chania Photo 10' },
+  { src: '/gallery/old-venetian-port-of-chania (11).jpg', width: 4608, height: 3456, alt: 'Old Venetian Port of Chania Photo 11' },
+  { src: '/gallery/old-venetian-port-of-chania (12).jpg', width: 4032, height: 3024, alt: 'Old Venetian Port of Chania Photo 12' },
+  { src: '/gallery/old-venetian-port-of-chania (13).jpg', width: 4000, height: 3000, alt: 'Old Venetian Port of Chania Photo 13' },
+  { src: '/gallery/old-venetian-port-of-chania (14).jpg', width: 3000, height: 4000, alt: 'Old Venetian Port of Chania Photo 14' },
+  { src: '/gallery/old-venetian-port-of-chania (15).jpg', width: 3000, height: 4000, alt: 'Old Venetian Port of Chania Photo 15' },
+  { src: '/gallery/old-venetian-port-of-chania (16).jpg', width: 4160, height: 3120, alt: 'Old Venetian Port of Chania Photo 16' },
+  { src: '/gallery/old-venetian-port-of-chania (17).jpg', width: 8160, height: 6144, alt: 'Old Venetian Port of Chania Photo 17' },
+  { src: '/gallery/old-venetian-port-of-chania (18).jpg', width: 2000, height: 1500, alt: 'Old Venetian Port of Chania Photo 18' },
 ];
 
 export default function Gallery() {
@@ -74,8 +75,11 @@ export default function Gallery() {
                     openLightbox();
                   }}
                 >
-                  <img
+                  <Image
                     src={photo.src}
+                    width={photo.width}
+                    height={photo.height}
+                    unoptimized
                     alt={photo.alt}
                     className="w-full h-full object-cover rounded-lg"
                     style={{ minHeight: i === 0 ? '400px' : '180px' }}
@@ -172,10 +176,14 @@ export default function Gallery() {
             </svg>
           </button>
 
-          <img
+          <Image
             src={galleryPhotos[currentIndex].src}
+            width={galleryPhotos[currentIndex].width}
+            height={galleryPhotos[currentIndex].height}
+            unoptimized
+            loading="eager"
             alt={galleryPhotos[currentIndex].alt}
-            className="max-w-[90vw] max-h-[85vh] object-contain rounded-lg"
+            className="w-auto h-auto max-w-[90vw] max-h-[85vh] object-contain rounded-lg"
             onClick={(e) => e.stopPropagation()}
           />
 

@@ -1,3 +1,4 @@
+import Image from 'next/image';
 import { useTranslations } from 'next-intl';
 
 export default function Hero() {
@@ -9,9 +10,12 @@ export default function Hero() {
     <section className="relative min-h-screen flex items-end pb-16 sm:pb-24 overflow-hidden">
       {/* Background image slideshow */}
       <div className="absolute inset-0">
-        <img
+        <Image
           src="/gallery/old-venetian-port-of-chania (1).jpg"
           alt={t('imgAlt') || 'Old Venetian Port of Chania'}
+          fill
+          unoptimized
+          priority
           className="w-full h-full object-cover"
         />
         <div className="absolute inset-0" style={{ background: 'var(--hero-overlay)' }} />
