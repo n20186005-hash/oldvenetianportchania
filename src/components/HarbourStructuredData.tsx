@@ -33,7 +33,7 @@ export default function HarbourStructuredData({ locale, description, title }: {
         isPartOf: { '@id': `${baseUrl}/#website` },
         inLanguage: locale === 'zh' ? 'zh-CN' : locale,
         datePublished: '2026-05-01',
-        dateModified: '2026-09-01',
+        dateModified: '2026-12-17',
         about: { '@id': `${baseUrl}/#attraction` },
       },
       {
@@ -54,7 +54,7 @@ export default function HarbourStructuredData({ locale, description, title }: {
         hasMap: 'https://maps.app.goo.gl/2ABtjDZz3dGynkJV8',
         sameAs: [
           'https://maps.app.goo.gl/2ABtjDZz3dGynkJV8',
-          'https://www.visitgreece.gr/inspirations/the_old_port_area_of_chania/',
+          'https://www.visitgreece.gr/en/inspirations/the-old-port-area-of-chania/',
         ],
         geo: {
           '@type': 'GeoCoordinates',
@@ -72,20 +72,6 @@ export default function HarbourStructuredData({ locale, description, title }: {
           '@type': 'AggregateRating',
           ratingValue: '4.8',
           reviewCount: '42404',
-        },
-        openingHoursSpecification: {
-          '@type': 'OpeningHoursSpecification',
-          dayOfWeek: [
-            'Monday',
-            'Tuesday',
-            'Wednesday',
-            'Thursday',
-            'Friday',
-            'Saturday',
-            'Sunday',
-          ],
-          opens: '00:00',
-          closes: '23:59',
         },
       },
     ],

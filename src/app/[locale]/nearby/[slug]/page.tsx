@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import lighthouse from '@/data/lighthouse.json';
 import Image from 'next/image';
 import { notFound } from 'next/navigation';
 import { setRequestLocale } from 'next-intl/server';
@@ -22,7 +23,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!place) notFound();
   const { name, visit } = place.translations[locale];
   const links = alternates(locale, `/nearby/${slug}`);
-  const title = `${name} | ${nearbyUI[locale].title}`;
+  const title = slug === 'lighthouse' ? lighthouse[locale].title : `${name} | ${nearbyUI[locale].title}`;
   return {
     title,
     description: visit,
@@ -57,11 +58,13 @@ export default async function PlacePage({ params }: Props) {
   const section = sectionLabels[locale];
   const stay = accommodation[locale][place.area];
   const { name, visit, background, tip, tagline } = place.translations[locale];
+  const walk = slug === 'lighthouse' ? lighthouse[locale] : undefined;
   const map = mapsUrl(place);
   const directions = `https://www.google.com/maps/dir/?${new URLSearchParams({
     api: '1',
     origin: 'Old Venetian Port of Chania, Greece',
     destination: slug === 'katholiko' ? 'Gouverneto Monastery, Akrotiri, Chania, Greece' : place.mapQuery,
+    ...(walk ? { waypoints: 'Neorio Moro, Chania Sailing Club, Chania, Greece' } : {}),
     ...(place.area === 'old' ? { travelmode: 'walking' } : {}),
   })}`;
   const nextStop = places.find((entry) => entry.slug === onward[slug]);
@@ -77,8 +80,8 @@ export default async function PlacePage({ params }: Props) {
   ].filter((entry) => entry[1]);
   const planning = <a className="underline" href={info?.source ?? map}>{info?.source ? labels.official : ui.maps}</a>;
   const reviews = <a className="underline" href={map}>{ui.reviews}</a>;
-  const visitingHours = info?.hours?.[locale] ?? <a className="underline" href={info?.source ?? map}>{section.access}</a>;
-  const admission = info?.admission?.[locale] ?? <a className="underline" href={info?.source ?? map}>{section.tickets}</a>;
+  const visitingHours = walk?.hours ?? info?.hours?.[locale] ?? <a className="underline" href={info?.source ?? map}>{section.access}</a>;
+  const admission = walk?.admission ?? info?.admission?.[locale] ?? <a className="underline" href={info?.source ?? map}>{section.tickets}</a>;
   const questions = [
     <>{ui.travel[place.area]} {routeLink}</>,
     background,
@@ -89,7 +92,7 @@ export default async function PlacePage({ params }: Props) {
     stay,
     <>{info?.address} <a className="underline" href={map}>{ui.maps}</a></>,
   ];
-  const faqPrompts = [...ui.faq, section.practical, section.where, section.pin];
+  const faqPrompts = walk?.faq.map(({ q }) => q) ?? [...ui.faq, section.practical, section.where, section.pin];
   const structured = {
     '@context': 'https://schema.org',
     '@graph': [
@@ -120,7 +123,7 @@ export default async function PlacePage({ params }: Props) {
           <header>
             <Link className="underline" href="/nearby">{ui.link}</Link>
             <h1 className="mt-4 font-display text-4xl font-semibold sm:text-5xl">{name}</h1>
-            <p className="mt-4 text-lg" style={{ color: 'var(--text-secondary)' }}>{tagline}</p>
+            <p className="mt-4 text-lg" style={{ color: 'var(--text-secondary)' }}>{walk ? visit : tagline}</p>
             <div className="mt-4 flex flex-wrap gap-x-5 gap-y-2">
               <a className="underline" href={map}>{ui.maps}</a>
               {reviews}
@@ -163,18 +166,18 @@ export default async function PlacePage({ params }: Props) {
           </section>
           <section>
             <h2 className="mb-4 font-display text-3xl font-semibold">{ui.transport}</h2>
-            <p className="mb-4">{ui.travel[place.area]}</p>
+            <p className="mb-4">{walk?.approach ?? ui.travel[place.area]}</p>
             {routeLink}
           </section>
           <section>
             <h2 id="discovery" className="mb-4 font-display text-3xl font-semibold">{section.discovery}</h2>
-            <p>{visit}</p>
+            <p>{walk?.view ?? visit}</p>
           </section>
           <section>
             <h2 className="mb-4 font-display text-3xl font-semibold">{guide.route}</h2>
             <ol className="list-decimal space-y-2 pl-6">
               <li>{routeLink}</li>
-              <li>{tip}</li>
+              <li>{walk?.returnWalk ?? tip}</li>
               {nextStop && <li>{guide.toNext} <PlaceLink place={nextStop} locale={locale} /></li>}
             </ol>
           </section>
@@ -213,14 +216,15 @@ export default async function PlacePage({ params }: Props) {
             <div className="space-y-3">
               {faqPrompts.map((question, index) => (
                 <details key={question} className="rounded-xl border p-4" style={{ borderColor: 'var(--border-color)' }}>
-                  <summary className="cursor-pointer font-semibold">{index === 1 ? guide.sights : question}</summary>
-                  <p className="mt-3">{questions[index]}</p>
+                  <summary className="cursor-pointer font-semibold">{!walk && index === 1 ? guide.sights : question}</summary>
+                  <p className="mt-3">{walk ? walk.faq[index].a : questions[index]}</p>
                 </details>
               ))}
             </div>
           </section>
           <nav aria-label={ui.related}>
             <h2 className="mb-4 font-display text-3xl font-semibold">{ui.related}</h2>
+            {walk && <Link className="mb-3 inline-block underline" href={{ pathname: '/', hash: 'route' }}>{walk.harbour}</Link>}
             <ul className="flex flex-wrap gap-x-5 gap-y-2">
               {[...(nextStop ? [nextStop] : []), ...next].map((entry) => <li key={entry.slug}><PlaceLink place={entry} locale={locale} /></li>)}
             </ul>

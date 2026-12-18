@@ -6,38 +6,38 @@
     "translations": {
       "zh": {
         "name": "哈尼亚灯塔",
-        "visit": "沿防波堤走到窄处，回头就能把港湾和彩色屋顶收进同一画面。",
+        "visit": "沿哈尼亚旧港东岸的 Akti Enoseos 走到莫罗船坞（Neorio Moro），再看现场是否允许沿防波堤走到灯塔基座。塔内通常不对外开放。",
         "background": "灯塔立在威尼斯防波堤末端，今天的塔身主要形成于埃及统治时期。",
-        "tip": "在旧港西岸就能拍到灯塔全景。走防波堤请穿防滑鞋，海浪打上堤面时留在岸边。",
-        "tagline": "从防波堤尽头回望旧港"
+        "tip": "堤上有些地方很窄，石面遇水易滑。即使已能看清塔基，遇到围挡或浪打上堤面也应折返。",
+        "tagline": "回程望向港池对岸，可以看清威尼斯船坞连成一排的拱顶。"
       },
       "en": {
         "name": "Chania Lighthouse",
-        "visit": "Follow the breakwater toward its narrow end, then turn back for a frame of the harbour and its colourful roofline.",
+        "visit": "Walk along Akti Enoseos to Neorio Moro on the east side of Chania’s old harbour. When access permits, follow the breakwater from there to the lighthouse base.",
         "background": "The present tower took shape mainly under Egyptian rule, at the tip of the Venetian breakwater.",
-        "tip": "The west quay gives a full view of the lighthouse. Wear grippy shoes on the breakwater and stay on the quay if waves wash over it.",
-        "tagline": "Harbour views from the breakwater"
+        "tip": "The path narrows and the stones can be slippery when wet. Turn back at barriers or if waves wash across the path, even if the tower is already in sight.",
+        "tagline": "Look back across the basin for the repeating arches of the Venetian dockyards."
       },
       "el": {
         "name": "Φάρος Χανίων",
-        "visit": "Προχωρήστε στον λιμενοβραχίονα και γυρίστε προς το λιμάνι για να χωρέσουν στο κάδρο και οι πολύχρωμες στέγες.",
+        "visit": "Για τον Φάρο Χανίων ακολουθήστε την Ακτή Ενώσεως ως το Νεώριο Μόρο. Από εκεί ο μόλος οδηγεί στη βάση του φάρου, εφόσον επιτρέπεται η διέλευση.",
         "background": "Ο σημερινός φάρος πήρε μορφή κυρίως επί Αιγυπτιοκρατίας, στην άκρη του ενετικού λιμενοβραχίονα.",
-        "tip": "Ο φάρος φαίνεται ολόκληρος από τη δυτική προκυμαία. Φορέστε αντιολισθητικά παπούτσια στον λιμενοβραχίονα και μείνετε στην προκυμαία αν τον σκεπάζουν κύματα.",
-        "tagline": "Θέα από τον λιμενοβραχίονα"
+        "tip": "Ο μόλος στενεύει και οι πέτρες γλιστρούν όταν βρέχονται. Αν δείτε εμπόδιο ή κύματα να περνούν πάνω από τη διαδρομή, μην προχωρήσετε.",
+        "tagline": "Στον δρόμο της επιστροφής οι καμάρες των Νεωρίων ξεχωρίζουν απέναντι από τον μόλο."
       },
       "de": {
         "name": "Leuchtturm von Chania",
-        "visit": "Gehen Sie auf der Mole bis zur schmalen Passage und blicken Sie zurück auf Hafen und bunte Dächer.",
+        "visit": "Folgen Sie der Akti Enoseos am östlichen Hafenbecken bis zum Neorio Moro. Dort beginnt der Weg über die Mole zum Leuchtturm von Chania, sofern er frei ist.",
         "background": "Der heutige Turm an der Spitze der venezianischen Mole entstand vor allem unter ägyptischer Herrschaft.",
-        "tip": "Vom Westkai sehen Sie den ganzen Leuchtturm. Tragen Sie auf der Mole Schuhe mit Profil und bleiben Sie bei überspülter Mole am Kai.",
-        "tagline": "Hafenblick von der Mole"
+        "tip": "Der Weg wird stellenweise schmal und nasse Steine sind rutschig. Kehren Sie bei einer Sperre oder überspültem Weg um, auch wenn der Turm schon nahe ist.",
+        "tagline": "Auf dem Rückweg sehen Sie über das Hafenbecken hinweg die Bögen der venezianischen Werften."
       },
       "fr": {
         "name": "Phare de La Canée",
-        "visit": "Avancez sur la jetée, puis retournez-vous pour cadrer le port et ses toits colorés.",
+        "visit": "Suivez Akti Enoseos à l’est du vieux port de La Canée jusqu’au Neorio Moro. Si le passage est autorisé, la digue mène de là au pied du phare.",
         "background": "La tour actuelle, au bout de la digue vénitienne, a surtout pris forme sous la domination égyptienne.",
-        "tip": "Le quai ouest offre une vue entière du phare. Portez des chaussures adhérentes sur la digue et restez sur le quai si les vagues la recouvrent.",
-        "tagline": "Vue sur le port depuis la digue"
+        "tip": "Le chemin se rétrécit et les pierres mouillées peuvent glisser. Faites demi-tour devant une barrière ou si les vagues recouvrent le passage, même à proximité du phare.",
+        "tagline": "Au retour, regardez de l’autre côté du bassin pour distinguer les arches des arsenaux vénitiens."
       }
     }
   },

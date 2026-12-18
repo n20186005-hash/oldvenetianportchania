@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Vieux Port Vénitien de La Canée (La Canée) - Guide & Localisation",
-    "description": "Découvrez le Vieux Port Vénitien, le port emblématique de La Canée, en Crète, Grèce. Carte, horaires, phare voisin et conseils pratiques."
+    "title": "Vieux port vénitien de La Canée | Du fort Firkas aux arsenaux",
+    "description": "Admirez le phare depuis le fort Firkas, longez les quais de La Canée jusqu’aux arsenaux vénitiens et repérez le départ de la digue au Neorio Moro."
   },
   "header": {
     "home": "Accueil",
@@ -12,8 +12,8 @@
     "toc": "Sur cette page"
   },
   "hero": {
-    "title": "Vieux Port Vénitien de La Canée (La Canée)",
-    "subtitle": "Guide & Localisation · Monument historique en Crète, Grèce",
+    "title": "Vieux port vénitien de La Canée",
+    "subtitle": "À pied du fort Firkas aux arsenaux vénitiens",
     "imgAlt": "Vieux Port Vénitien de La Canée - port historique à La Canée, en Crète",
     "rating": "4.8",
     "reviewCount": "42 404 avis",
@@ -22,9 +22,14 @@
     "mapsLink": "https://maps.app.goo.gl/2ABtjDZz3dGynkJV8"
   },
   "intro": {
-    "title": "Votre guide de La Canée et de son Vieux Port",
-    "description": "Le Vieux Port Vénitien est le cœur de la vieille ville de La Canée et l'un des monuments les plus emblématiques de Crète. Construit pendant la période vénitienne (1204-1669), il séduit par son architecture pittoresque, ses bâtiments colorés et son phare historique. Toute visite de La Canée commence ici, entre arsenaux vénitiens, constructions ottomanes et l'animation du port.",
-    "breadcrumb": ["Vieux Port Vénitien de La Canée", "La Canée", "Crète", "Grèce"],
+    "title": "De quel côté du port commencer la balade ?",
+    "description": "Depuis le fort Firkas, le phare semble tout proche. Pourtant, la passe empruntée par les bateaux vous en sépare. Pour voir la tour en entier, restez sur le quai ouest. Pour en rejoindre le pied, faites le tour du bassin jusqu’au Neorio Moro, à l’est.",
+    "breadcrumb": [
+      "Vieux Port Vénitien de La Canée",
+      "La Canée",
+      "Crète",
+      "Grèce"
+    ],
     "visitGuide": {
       "title": "Conseils de visite",
       "items": [
@@ -137,7 +142,7 @@
   "hours": {
     "title": "Horaires de visite",
     "park": "Accès",
-    "parkTime": "Ouvert 24h/24, toute l'année",
+    "parkTime": "La promenade sur les quais est libre. Respectez les restrictions affichées à l’entrée de la digue et vérifiez les horaires de chaque musée.",
     "bestTime": "Meilleure période",
     "bestTimeSpring": "Printemps : climat agréable, moins de touristes",
     "bestTimeSummer": "Été : tôt le matin ou le soir pour éviter la chaleur",
@@ -210,16 +215,17 @@
     ]
   },
   "route": {
-    "title": "Itinéraire recommandé",
-    "overview": "Explorez le port historique et ses environs.",
+    "title": "Le tour du port d’ouest en est",
+    "overview": "Pour une courte promenade, faites demi-tour à la mosquée Yali. Pour voir les anciens ateliers de réparation des navires, poursuivez jusqu’aux arsenaux.",
     "steps": [
-      "Commencer à l'entrée du port vénitien",
-      "Se promener le long de la promenade du front de mer",
-      "Visiter le phare au bout de la jetée",
-      "Explorer les arsenaux historiques (Arsenali)",
-      "Dîner dans un restaurant du bord de l'eau",
-      "Photographier le coucher de soleil depuis la jetée ouest"
-    ]
+      "Partez du fort Firkas, face à la passe où circulent les bateaux.",
+      "Longez le quai en gardant l’eau à gauche jusqu’à la coupole de la mosquée Yali.",
+      "Passez devant le Grand Arsenal et repérez la rangée de halles voûtées des chantiers navals vénitiens.",
+      "Suivez Akti Enoseos jusqu’au Neorio Moro, qui abrite le club de voile de La Canée.",
+      "Lisez les panneaux au départ de la digue. Si les vagues passent par-dessus, éloignez-vous du bord.",
+      "Si vous poursuivez vers le phare, prévoyez le retour par le même chemin jusqu’au Neorio Moro."
+    ],
+    "lighthouse": "Phare de La Canée | Accès à la digue depuis le Neorio Moro"
   },
   "photoSpots": {
     "title": "Meilleurs spots photo",
@@ -332,24 +338,32 @@
     "subtitle": "Réponses rapides aux questions les plus courantes des visiteurs sur le Vieux Port Vénitien de La Canée.",
     "items": [
       {
-        "q": "Où se trouve le Vieux Port Vénitien de La Canée ?",
-        "a": "Le Vieux Port Vénitien se trouve au 8, rue Ag. Markou, au cœur de la vieille ville de La Canée, sur l'île de Crète, en Grèce."
+        "q": "Où rejoindre la promenade en venant de la vieille ville ?",
+        "a": "Repérez la coupole de la mosquée Yali. De là, suivez le quai vers l’ouest pour le fort Firkas ou vers l’est pour les arsenaux."
       },
       {
-        "q": "La visite du Vieux Port est-elle gratuite ?",
-        "a": "Oui. La zone du port et la promenade des quais sont des espaces publics, accessibles gratuitement toute l'année, 24h/24."
+        "q": "Faut-il un billet pour visiter le port ?",
+        "a": "La promenade devant les monuments est gratuite. Pour le musée maritime au fort Firkas, vérifiez à part le tarif et l’heure de la dernière entrée."
+      },
+      {
+        "q": "D’où photographier le phare en entier ?",
+        "a": "Du côté du fort Firkas, on voit la tour du socle à la lanterne. Revenez vers la mosquée Yali pour inclure la courbe des quais dans le cadre."
+      },
+      {
+        "q": "Quel tronçon choisir avec une poussette ?",
+        "a": "Restez sur le quai intérieur, côté façades, à distance du bord. Les passages étroits et irréguliers de la digue laissent peu de place pour faire demi-tour."
+      },
+      {
+        "q": "Comment inclure le musée maritime dans la balade ?",
+        "a": "Commencez par le musée au fort Firkas pendant les heures d’entrée, puis partez vers les arsenaux. Gardez pour la fin le détour par le phare, qui vous ramène à l’est."
+      },
+      {
+        "q": "Où faire demi-tour si la digue est fermée ?",
+        "a": "Depuis le Neorio Moro, revenez vers les arsenaux. Si les vagues atteignent le quai, éloignez-vous du front de mer par les rues de la vieille ville."
       },
       {
         "q": "Où puis-je me garer près du vieux port ?",
         "a": "La vieille ville et les quais sont des zones piétonnes à accès restreint. Plusieurs parkings municipaux se trouvent en bordure de la vieille ville ; ils se remplissent vite en été."
-      },
-      {
-        "q": "Quels sont les meilleurs spots photo au vieux port ?",
-        "a": "Les spots les plus emblématiques sont le phare au bout de la jetée, le quai est avec les arsenaux vénitiens et la jetée ouest pour le coucher de soleil."
-      },
-      {
-        "q": "Le vieux port est-il adapté aux enfants ?",
-        "a": "Oui. La promenade des quais est plate et facile à parcourir, avec de la place pour les poussettes. Surveillez les enfants près des rebords non protégés des quais et de la jetée."
       },
       {
         "q": "Puis-je faire une excursion en bateau depuis le port ?",
@@ -367,7 +381,7 @@
     "items": [
       {
         "name": "Organisation nationale du tourisme grec (GNTO)",
-        "url": "https://www.visitgreece.gr/inspirations/the_old_port_area_of_chania/"
+        "url": "https://www.visitgreece.gr/en/inspirations/the-old-port-area-of-chania/"
       },
       {
         "name": "Ministère grec de la Culture et des Sports",
@@ -375,7 +389,7 @@
       },
       {
         "name": "Municipalité de La Canée & Tourisme officiel",
-        "url": "https://www.chaniatourism.gr/"
+        "url": "https://www.chaniatourism.gr/neighborhood/venetian-harbor/"
       },
       {
         "name": "Fonds portuaire municipal de La Canée",

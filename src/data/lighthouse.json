@@ -1,0 +1,217 @@
+{
+  "el": {
+    "title": "Φάρος Χανίων | Πώς θα φτάσετε στον μόλο από το Νεώριο Μόρο",
+    "hours": "Η πρόσβαση στον μόλο εξαρτάται από τη σήμανση και τον καιρό. Ο πύργος δεν δέχεται τακτικές επισκέψεις.",
+    "admission": "Η εξωτερική διαδρομή είναι δωρεάν. Δεν περιλαμβάνει ανάβαση στον φάρο.",
+    "approach": "Στο ανατολικό άκρο του λιμανιού αναζητήστε τον Ιστιοπλοϊκό Όμιλο στο Νεώριο Μόρο. Από εκεί ακολουθήστε τον μόλο με τη λιμενολεκάνη στα αριστερά σας.",
+    "view": "Για θέα προς την παλιά πόλη, σταθείτε σε φαρδύ σημείο και κοιτάξτε προς το Γιαλί Τζαμί. Δεν χρειάζεται να φτάσετε στη βάση ούτε να ανεβείτε στο τοιχίο.",
+    "faq": [
+      {
+        "q": "Πού αρχίζει ο δρόμος για τον φάρο;",
+        "a": "Βάλτε ως πρώτο προορισμό το Νεώριο Μόρο στην Ακτή Ενώσεως. Η καρφίτσα του φάρου δείχνει το τέρμα της διαδρομής."
+      },
+      {
+        "q": "Περνάω απέναντι από τον Φιρκά;",
+        "a": "Όχι, ανάμεσα στο φρούριο και τον φάρο περνούν σκάφη. Περπατήστε γύρω από το λιμάνι, περνώντας από το Γιαλί Τζαμί και τα Νεώρια."
+      },
+      {
+        "q": "Μπορώ να ανέβω στον πύργο;",
+        "a": "Προγραμματίστε μόνο εξωτερική επίσκεψη. Ακόμη κι αν ο μόλος είναι ανοιχτός, η εσωτερική σκάλα δεν είναι διαθέσιμη για τη συνηθισμένη βόλτα."
+      },
+      {
+        "q": "Πότε να γυρίσω πίσω;",
+        "a": "Σταματήστε πριν από τυχόν αποκλεισμό ή βρεγμένο τμήμα που το χτυπά το κύμα. Μην ανεβαίνετε στο τοιχίο για να παρακάμψετε εμπόδια."
+      },
+      {
+        "q": "Υπάρχει άλλη έξοδος από τη βάση;",
+        "a": "Ο μόλος τελειώνει εκεί. Κρατήστε χρόνο και φως για την ίδια απόσταση προς το Μόρο πριν συνεχίσετε στην πόλη."
+      },
+      {
+        "q": "Αξίζει να πάω με μικρά παιδιά;",
+        "a": "Για να δείτε τον φάρο μαζί, προτιμήστε την προκυμαία κοντά στον Φιρκά. Έτσι αποφεύγετε τα στενά περάσματα και την ανάγκη να κάνετε στην άκρη για όσους επιστρέφουν."
+      },
+      {
+        "q": "Γιατί λέγεται Αιγυπτιακός;",
+        "a": "Οι Ενετοί κατασκεύασαν τον αρχικό φάρο. Η ανακατασκευή του τον 19ο αιώνα, επί Αιγυπτιοκρατίας, του έδωσε τη χαρακτηριστική λεπτή μορφή του."
+      },
+      {
+        "q": "Πού να σταθώ για φωτογραφία στο ηλιοβασίλεμα;",
+        "a": "Για τη σιλουέτα του φάρου με φόντο τον ουρανό μείνετε στη δυτική προκυμαία. Έτσι δεν θα χρειαστεί να επιστρέψετε από τον μόλο στο σκοτάδι."
+      }
+    ],
+    "harbour": "Παλιό Ενετικό Λιμάνι Χανίων",
+    "returnWalk": "Επιστρέψτε από τον ίδιο μόλο στο Νεώριο Μόρο και συνεχίστε κατά μήκος της προκυμαίας."
+  },
+  "en": {
+    "title": "Chania Lighthouse Walk | Breakwater Access at Neorio Moro",
+    "hours": "Access depends on local restrictions and sea conditions. The tower has no regular public visiting hours.",
+    "admission": "The outdoor walk is free. It does not include a climb inside the tower.",
+    "approach": "Find the Chania Sailing Club at Neorio Moro at the eastern end of the port. Join the breakwater here and keep the sheltered harbour water on your left as you walk out.",
+    "view": "For a view of the old town, stop where the path widens and look across to the dome of Yali Mosque. You can see the waterfront without reaching the tip or climbing onto the wall.",
+    "faq": [
+      {
+        "q": "What should I enter in my map app first?",
+        "a": "Search for Neorio Moro on Akti Enoseos to find the landward end of the walk. The lighthouse pin marks the far end, out on the water."
+      },
+      {
+        "q": "Can I cross directly from Firkas Fortress?",
+        "a": "No. Boats pass through the gap between the fort and the tower. Walk around the basin past Yali Mosque and the ship sheds to reach the east side."
+      },
+      {
+        "q": "Can visitors climb the lighthouse?",
+        "a": "Plan for an exterior view. Even when you can walk to the base, the internal stairs are normally closed to visitors."
+      },
+      {
+        "q": "When should I turn back?",
+        "a": "Stop before any barrier or stretch of stone being washed by waves. Never use the top of the wall to get around a closure."
+      },
+      {
+        "q": "Is there another way out at the far end?",
+        "a": "The breakwater ends at the tower. Allow as much daylight for the walk back to Neorio Moro as you used on the outward leg."
+      },
+      {
+        "q": "Should I take young children along the breakwater?",
+        "a": "For a family view of the tower, use the quay by Firkas. You avoid the narrow sections where you would need to pass people coming the other way."
+      },
+      {
+        "q": "Why is it called the Egyptian Lighthouse?",
+        "a": "The first lighthouse was Venetian. Its slender profile dates to a rebuilding under Egyptian rule in the 19th century."
+      },
+      {
+        "q": "Where can I watch the light fade over the harbour?",
+        "a": "For a silhouette of the tower against the sky, stay on the west quay. You can linger there without having to walk back along the breakwater in the dark."
+      }
+    ],
+    "harbour": "Old Venetian Port of Chania",
+    "returnWalk": "Retrace the breakwater to Neorio Moro before following the quay back to the ship sheds."
+  },
+  "zh": {
+    "title": "哈尼亚灯塔步行指南｜莫罗船坞入口与防波堤通行条件",
+    "hours": "防波堤通行取决于现场管制和海况。灯塔没有常规入内参观时段。",
+    "admission": "沿堤步行免费，行程仅到塔外。",
+    "approach": "先找旧港东端莫罗船坞的哈尼亚帆船俱乐部。从这一侧上堤，走向灯塔时，左手边是内港。",
+    "view": "想拍老城，选堤面较宽的地方停步，朝亚利清真寺的圆顶望去。途中就能看到整段港岸，无需走到尽头或爬上堤墙。",
+    "faq": [
+      {
+        "q": "导航先搜哪里？",
+        "a": "先搜 Akti Enoseos 路上的 Neorio Moro，找到防波堤与陆地相接的一端。地图上的灯塔图钉标的是步行终点。"
+      },
+      {
+        "q": "从菲尔卡斯堡能直接走过去吗？",
+        "a": "不能。堡垒和灯塔之间是船只通行的港口入口。需要沿内港经过亚利清真寺和船坞，绕到东侧。"
+      },
+      {
+        "q": "能进灯塔登顶吗？",
+        "a": "按外观参观安排行程。即使当天能走到塔基，塔内楼梯通常也不向游客开放。"
+      },
+      {
+        "q": "什么时候应放弃继续往前走？",
+        "a": "遇到封锁线或海浪冲刷的湿滑路段，在到达障碍前就折返。不要爬上堤墙绕过围挡。"
+      },
+      {
+        "q": "塔基附近还有别的出口吗？",
+        "a": "防波堤在灯塔处结束。去程走了多久，至少留出同样长的日照时间返回莫罗船坞，再继续逛老城。"
+      },
+      {
+        "q": "带幼儿看灯塔要上堤吗？",
+        "a": "在菲尔卡斯堡旁的岸上就能看清灯塔，也能避开堤上需要和返程行人侧身相让的窄段。"
+      },
+      {
+        "q": "为什么又叫埃及灯塔？",
+        "a": "最早的灯塔由威尼斯人建造。如今细长的塔身主要源自十九世纪埃及统治时期的重建。"
+      },
+      {
+        "q": "傍晚拍灯塔剪影，选哪一边？",
+        "a": "留在西岸，以天空为背景拍摄塔身。等到天色变暗再离开，也不用摸黑沿堤折返。"
+      }
+    ],
+    "harbour": "哈尼亚威尼斯旧港",
+    "returnWalk": "沿堤往返莫罗船坞后，再从东岸走回威尼斯船坞。"
+  },
+  "de": {
+    "title": "Leuchtturm von Chania | Zu Fuß ab Neorio Moro über die Mole",
+    "hours": "Die Mole ist je nach Seegang und örtlichen Sperren zugänglich. Der Turm hat keine regulären Besuchszeiten.",
+    "admission": "Der Weg im Freien ist kostenlos. Ein Aufstieg im Turm ist nicht vorgesehen.",
+    "approach": "Suchen Sie am östlichen Hafenende den Segelclub im Neorio Moro. Von dort gehen Sie auf die Mole. Das geschützte Hafenbecken liegt dabei links.",
+    "view": "Für den Blick auf die Altstadt halten Sie an einer breiteren Stelle und schauen zur Kuppel der Yali-Moschee. Dazu müssen Sie weder bis zur Spitze gehen noch auf die Mauer steigen.",
+    "faq": [
+      {
+        "q": "Welches Ziel gebe ich zuerst in die Karte ein?",
+        "a": "Suchen Sie nach Neorio Moro an der Akti Enoseos. Hier beginnt die Mole an Land. Die Markierung des Leuchtturms liegt am anderen Ende des Weges."
+      },
+      {
+        "q": "Gibt es einen direkten Übergang vom Fort Firkas?",
+        "a": "Nein. Zwischen Fort und Turm liegt die Fahrrinne. Folgen Sie dem Kai an der Yali-Moschee und den Werften vorbei zur Ostseite."
+      },
+      {
+        "q": "Kann ich den Turm besteigen?",
+        "a": "Planen Sie eine Außenbesichtigung ein. Auch wenn der Sockel erreichbar ist, bleibt die Treppe im Inneren normalerweise für Besucher geschlossen."
+      },
+      {
+        "q": "Wann sollte ich umkehren?",
+        "a": "Drehen Sie vor Absperrungen oder von Wellen überspülten Steinen um. Klettern Sie nicht auf die Mauer, um Hindernisse zu umgehen."
+      },
+      {
+        "q": "Gibt es am Turm einen zweiten Ausgang?",
+        "a": "Die Mole endet hier. Rechnen Sie für den Rückweg zum Neorio Moro mit ebenso viel Tageslicht wie für den Hinweg."
+      },
+      {
+        "q": "Sollte ich mit kleinen Kindern auf die Mole gehen?",
+        "a": "Den Turm sehen Sie gut vom Kai am Fort Firkas aus. Dort ersparen Sie sich das Ausweichen bei Gegenverkehr auf den schmalen Stellen."
+      },
+      {
+        "q": "Warum heißt er auch Ägyptischer Leuchtturm?",
+        "a": "Die Venezianer errichteten den ersten Turm. Seine schlanke Form erhielt er beim Wiederaufbau im 19. Jahrhundert unter ägyptischer Herrschaft."
+      },
+      {
+        "q": "Wo kann ich den Turm in der Dämmerung fotografieren?",
+        "a": "Am Westkai hebt sich der Umriss des Turms vom Himmel ab. So können Sie bis zum letzten Licht bleiben und müssen nicht im Dunkeln über die Mole zurück."
+      }
+    ],
+    "harbour": "Alter Venezianischer Hafen von Chania",
+    "returnWalk": "Gehen Sie über die Mole zum Neorio Moro zurück und folgen Sie dann dem Kai zu den Werften."
+  },
+  "fr": {
+    "title": "Phare de La Canée | Accès à la digue depuis le Neorio Moro",
+    "hours": "L’accès à la digue dépend de la mer et des restrictions locales. La tour n’a pas d’horaires de visite réguliers.",
+    "admission": "La promenade en plein air est gratuite. Elle ne comprend pas de montée dans la tour.",
+    "approach": "À l’extrémité est du port, cherchez le club de voile au Neorio Moro. Engagez-vous sur la digue en gardant les eaux abritées du port à gauche.",
+    "view": "Pour voir la vieille ville, arrêtez-vous là où le chemin s’élargit et regardez vers la coupole de la mosquée Yali. Inutile d’aller jusqu’au bout ou de monter sur le muret.",
+    "faq": [
+      {
+        "q": "Que saisir en premier dans mon application de cartes ?",
+        "a": "Cherchez le Neorio Moro sur Akti Enoseos pour trouver le départ à terre. Le repère du phare correspond à l’autre bout de la digue."
+      },
+      {
+        "q": "Peut-on traverser depuis le fort Firkas ?",
+        "a": "Non, les bateaux passent entre le fort et la tour. Contournez le bassin en passant par la mosquée Yali et les anciens chantiers navals."
+      },
+      {
+        "q": "Peut-on monter dans le phare ?",
+        "a": "Prévoyez de voir la tour de l’extérieur. Même quand on peut rejoindre le socle, l’escalier intérieur est habituellement fermé au public."
+      },
+      {
+        "q": "Quand faut-il rebrousser chemin ?",
+        "a": "Arrêtez-vous avant toute barrière ou portion balayée par les vagues. Ne montez pas sur le muret pour contourner un obstacle."
+      },
+      {
+        "q": "Y a-t-il une autre sortie au pied du phare ?",
+        "a": "La digue se termine ici. Gardez autant de temps de jour pour revenir au Neorio Moro que pour l’aller."
+      },
+      {
+        "q": "Faut-il emmener de jeunes enfants sur la digue ?",
+        "a": "Le quai près du fort Firkas offre une vue dégagée sur la tour. Vous évitez ainsi de croiser les promeneurs dans les passages les plus étroits."
+      },
+      {
+        "q": "Pourquoi parle-t-on du phare égyptien ?",
+        "a": "Les Vénitiens ont construit le premier phare. Sa silhouette élancée vient de sa reconstruction au XIXᵉ siècle, sous administration égyptienne."
+      },
+      {
+        "q": "Où photographier le phare à la tombée du jour ?",
+        "a": "Depuis le quai ouest, la silhouette de la tour se détache sur le ciel. Vous pouvez attendre les dernières lueurs sans devoir rentrer par la digue dans le noir."
+      }
+    ],
+    "harbour": "Vieux port vénitien de La Canée",
+    "returnWalk": "Revenez par la digue au Neorio Moro avant de longer les quais vers les arsenaux."
+  }
+}

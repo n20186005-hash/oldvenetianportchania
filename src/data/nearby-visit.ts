@@ -46,7 +46,7 @@ export const visitorLabels = {
 };
 
 export const visitorInfo: Record<string, VisitorInfo> = {
-  lighthouse: { source: municipalityGuide, address: 'Limani, Chania 731 32' },
+  lighthouse: { source: 'https://www.chaniatourism.gr/neighborhood/venetian-harbor/', address: 'Limani, Chania 731 32' },
   'firka-fortress': {
     source: 'https://api.et.gr/apiFEK/2/2026/6405/pdf#page=27',
     address: 'Akti Kountourioti, Chania 731 31',

@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Old Venetian Port of Chania (Chania) - Visitor Guide & Location",
-    "description": "Discover Old Venetian Port of Chania, the iconic harbor in Chania, Crete, Greece. View location map, opening details, nearby Venetian Lighthouse, Firkas Fortress and travel tips."
+    "title": "Old Venetian Port of Chania | Walk from Firkas to the Dockyards",
+    "description": "See Chania’s lighthouse from Firkas Fortress, follow the waterfront past Yali Mosque to the Venetian dockyards and find the start of the breakwater at Neorio Moro."
   },
   "header": {
     "home": "Home",
@@ -12,8 +12,8 @@
     "toc": "On This Page"
   },
   "hero": {
-    "title": "Old Venetian Port of Chania (Chania)",
-    "subtitle": "Visitor Guide & Location · Historic Landmark in Crete, Greece",
+    "title": "Old Venetian Port of Chania",
+    "subtitle": "A waterfront walk from Firkas Fortress to the Venetian dockyards",
     "imgAlt": "Old Venetian Port of Chania - historic harbor in Chania, Crete, Greece",
     "rating": "4.8",
     "reviewCount": "42,404 reviews",
@@ -22,9 +22,14 @@
     "mapsLink": "https://maps.app.goo.gl/2ABtjDZz3dGynkJV8"
   },
   "intro": {
-    "title": "Your Guide to Chania & the Venetian Port",
-    "description": "The Old Venetian Port of Chania is the heart of Chania's old town and one of the most iconic landmarks in Crete, Greece. Built during the Venetian period (1204-1669), it captivates visitors with its picturesque architecture, colorful buildings and historic lighthouse. Whether you are planning what to see in Chania, searching for the best waterfront restaurants, or need parking information near the harbor, this complete guide covers everything you need.",
-    "breadcrumb": ["Old Venetian Port of Chania", "Chania", "Crete", "Greece"],
+    "title": "Which side of the harbour should you start on?",
+    "description": "From Firkas Fortress, the lighthouse looks only a few steps away. The harbour entrance lies between them. Stay on the west quay for a short visit with a view of the whole tower. To walk towards its base, follow the water all the way round to Neorio Moro on the east side.",
+    "breadcrumb": [
+      "Old Venetian Port of Chania",
+      "Chania",
+      "Crete",
+      "Greece"
+    ],
     "visitGuide": {
       "title": "Visit Tips",
       "items": [
@@ -137,7 +142,7 @@
   "hours": {
     "title": "Visiting Hours",
     "park": "Access",
-    "parkTime": "Open 24 hours, all year round",
+    "parkTime": "The quays are free to explore. Check local restrictions at the breakwater and each museum’s own hours before going inside.",
     "bestTime": "Best Time to Visit",
     "bestTimeSpring": "Spring: Pleasant weather, fewer tourists",
     "bestTimeSummer": "Summer: Early morning or evening to avoid heat",
@@ -210,16 +215,17 @@
     ]
   },
   "route": {
-    "title": "Recommended Route",
-    "overview": "Explore the historic harbor and its surroundings.",
+    "title": "Walking the harbour from west to east",
+    "overview": "Turn back at Yali Mosque for a short stroll. For a closer look at where ships were repaired, carry on to the vaulted dockyards.",
     "steps": [
-      "Start from the Venetian Harbor entrance",
-      "Walk along the waterfront promenade",
-      "Visit the Egyptian Lighthouse at the breakwater",
-      "Explore the historic Arsenali (shipyards)",
-      "Enjoy dining at a waterfront restaurant",
-      "Capture sunset photos from the western pier"
-    ]
+      "Start outside Firkas Fortress and look across the narrow channel used by boats.",
+      "Keep the water on your left as you follow the curve of the quay to the dome of Yali Mosque.",
+      "Pass the Grand Arsenal and look for the row of vaulted Venetian ship sheds.",
+      "Follow Akti Enoseos to Neorio Moro, home of the Chania Sailing Club.",
+      "Check the signs where the breakwater begins. If waves are washing over it, stay well back from the water.",
+      "If you go out towards the lighthouse, allow time to retrace your steps to Neorio Moro."
+    ],
+    "lighthouse": "Chania Lighthouse Walk | Breakwater Access at Neorio Moro"
   },
   "photoSpots": {
     "title": "Top Photo Spots",
@@ -332,24 +338,32 @@
     "subtitle": "Quick answers to the most common visitor questions about the Old Venetian Port of Chania.",
     "items": [
       {
-        "q": "Where is the Old Venetian Port of Chania located?",
-        "a": "The Old Venetian Port of Chania is located at Ag. Markou 8, in the heart of Chania's old town on the island of Crete, Greece."
+        "q": "Where should I start if I arrive from the old town?",
+        "a": "Use the dome of Yali Mosque to get your bearings. Go west along the waterfront for Firkas or east for the dockyards. You can join the walk here in either direction."
       },
       {
-        "q": "Is the Old Venetian Port free to visit?",
-        "a": "Yes. The port area and the waterfront promenade are public spaces, open free of charge all year round, 24 hours a day."
+        "q": "Do I need a ticket for the harbour?",
+        "a": "The walk past the monuments is free. If you want to go inside the Maritime Museum at Firkas, check its admission charge and last entry separately."
+      },
+      {
+        "q": "Where can I photograph the whole lighthouse?",
+        "a": "Stand on the Firkas side to include the base and lantern. Walk back towards Yali Mosque to bring the sweep of the waterfront into the picture."
+      },
+      {
+        "q": "Which part works best with a pushchair?",
+        "a": "Keep to the landward side of the inner quay, away from the water’s edge. The narrow, uneven sections of the breakwater leave little room to turn a pushchair."
+      },
+      {
+        "q": "How do I fit in the Maritime Museum?",
+        "a": "Start at Firkas while the museum is admitting visitors, then continue east to the dockyards. Leave the lighthouse walk until last as it takes you back to the east end again."
+      },
+      {
+        "q": "Where should I turn around if the breakwater is closed?",
+        "a": "At Neorio Moro, turn back towards the dockyards. If spray reaches the quay, move inland instead of following the edge."
       },
       {
         "q": "Where can I park near the old port?",
         "a": "The old town and waterfront are pedestrian zones with restricted vehicle access. Several municipal car parks are located at the edge of the old town; spaces fill quickly in summer."
-      },
-      {
-        "q": "What are the best photo spots at the old port?",
-        "a": "The most iconic spots are the Egyptian Lighthouse at the breakwater, the eastern quay with the Venetian Arsenali, and the western pier for sunset views."
-      },
-      {
-        "q": "Is the old port suitable for visiting with children?",
-        "a": "Yes. The waterfront promenade is flat and easy to walk, with plenty of space for strollers. Keep an eye on little ones near the unguarded quayside edges and the breakwater."
       },
       {
         "q": "Can I take a boat tour from the port?",
@@ -367,7 +381,7 @@
     "items": [
       {
         "name": "Greek National Tourism Organization (GNTO)",
-        "url": "https://www.visitgreece.gr/inspirations/the_old_port_area_of_chania/"
+        "url": "https://www.visitgreece.gr/en/inspirations/the-old-port-area-of-chania/"
       },
       {
         "name": "Greek Ministry of Culture and Sports",
@@ -375,7 +389,7 @@
       },
       {
         "name": "Chania City Government & Tourism",
-        "url": "https://www.chaniatourism.gr/"
+        "url": "https://www.chaniatourism.gr/neighborhood/venetian-harbor/"
       },
       {
         "name": "Chania Port Authority",

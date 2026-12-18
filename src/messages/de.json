@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Alter Venezianischer Hafen Chania (Chania) - Reiseführer & Lage",
-    "description": "Entdecken Sie den Alten Venezianischen Hafen, das Wahrzeichen in Chania, Kreta, Griechenland. Lagekarte, Öffnungszeiten, nahegelegener Leuchtturm und Reisetipps."
+    "title": "Alter Venezianischer Hafen von Chania | Vom Fort zu den Werften",
+    "description": "Vom Fort Firkas sehen Sie den Leuchtturm in voller Höhe. Folgen Sie dem Kai über die Yali-Moschee zu den Werften und zum Beginn der Mole am Neorio Moro."
   },
   "header": {
     "home": "Startseite",
@@ -12,8 +12,8 @@
     "toc": "Auf dieser Seite"
   },
   "hero": {
-    "title": "Alter Venezianischer Hafen Chania (Chania)",
-    "subtitle": "Reiseführer & Lage · Historisches Wahrzeichen in Kreta, Griechenland",
+    "title": "Alter Venezianischer Hafen von Chania",
+    "subtitle": "Zu Fuß vom Fort Firkas zu den venezianischen Werften",
     "imgAlt": "Alter Venezianischer Hafen Chania - historischer Hafen in Chania, Kreta",
     "rating": "4.8",
     "reviewCount": "42.404 Bewertungen",
@@ -22,9 +22,14 @@
     "mapsLink": "https://maps.app.goo.gl/2ABtjDZz3dGynkJV8"
   },
   "intro": {
-    "title": "Ihr Reiseführer für Chania und den Venezianischen Hafen",
-    "description": "Der Alte Venezianische Hafen ist das Herz der Altstadt von Chania und eines der berühmtesten Wahrzeichen Kretas. Erbaut während der venezianischen Herrschaft (1204-1669), besticht er durch malerische Architektur, bunte Gebäude und den historischen Leuchtturm. Wer Chania Sehenswürdigkeiten erkunden möchte, beginnt hier – zwischen venezianischen Werften, osmanischen Bauten und dem lebendigen Hafenviertel.",
-    "breadcrumb": ["Alter Venezianischer Hafen Chania", "Chania", "Kreta", "Griechenland"],
+    "title": "Auf welcher Hafenseite beginnt der Spaziergang?",
+    "description": "Am Fort Firkas wirkt der Leuchtturm zum Greifen nah. Dazwischen liegt die Hafeneinfahrt. Für einen kurzen Besuch mit Blick auf den ganzen Turm genügt der Westkai. Wer bis zum Fuß des Turms gehen möchte, muss erst um das Hafenbecken herum zum Neorio Moro im Osten.",
+    "breadcrumb": [
+      "Alter Venezianischer Hafen Chania",
+      "Chania",
+      "Kreta",
+      "Griechenland"
+    ],
     "visitGuide": {
       "title": "Besuchstipps",
       "items": [
@@ -137,7 +142,7 @@
   "hours": {
     "title": "Öffnungszeiten",
     "park": "Zugang",
-    "parkTime": "24 Stunden geöffnet, das ganze Jahr",
+    "parkTime": "Der Spaziergang am Kai ist kostenlos. Beachten Sie Sperren an der Mole und die eigenen Öffnungszeiten der Museen.",
     "bestTime": "Beste Reisezeit",
     "bestTimeSpring": "Frühling: Angenehmes Wetter, weniger Touristen",
     "bestTimeSummer": "Sommer: Früher Morgen oder Abend, um die Hitze zu vermeiden",
@@ -210,16 +215,17 @@
     ]
   },
   "route": {
-    "title": "Empfohlene Route",
-    "overview": "Erkunden Sie den historischen Hafen und seine Umgebung.",
+    "title": "Am Hafen entlang von West nach Ost",
+    "overview": "Für eine kurze Runde kehren Sie an der Yali-Moschee um. Wenn Sie sehen möchten, wo früher Schiffe repariert wurden, gehen Sie weiter zu den Werfthallen.",
     "steps": [
-      "Am Eingang des Venezianischen Hafens starten",
-      "Entlang der Uferpromenade spazieren",
-      "Den ägyptischen Leuchtturm am Wellenbrecher besuchen",
-      "Die historischen Werften (Arsenali) erkunden",
-      "In einem Restaurant am Wasser essen",
-      "Den Sonnenuntergang vom westlichen Pier aus fotografieren"
-    ]
+      "Beginnen Sie vor dem Fort Firkas mit Blick auf die schmale Durchfahrt für Boote.",
+      "Folgen Sie dem Bogen des Kais mit dem Wasser zu Ihrer Linken bis zur Kuppel der Yali-Moschee.",
+      "Hinter dem Großen Arsenal sehen Sie die Reihe der gewölbten venezianischen Werfthallen.",
+      "Gehen Sie auf der Akti Enoseos bis zum Neorio Moro, dem Sitz des Segelclubs von Chania.",
+      "Achten Sie am Anfang der Mole auf Schilder. Schlagen Wellen über den Weg, halten Sie Abstand zur Wasserkante.",
+      "Planen Sie für den Abstecher zum Leuchtturm auch den Rückweg zum Neorio Moro ein."
+    ],
+    "lighthouse": "Leuchtturm von Chania | Zu Fuß ab Neorio Moro über die Mole"
   },
   "photoSpots": {
     "title": "Top-Fotospots",
@@ -332,24 +338,32 @@
     "subtitle": "Schnelle Antworten auf die häufigsten Besucherfragen zum Alten Venezianischen Hafen von Chania.",
     "items": [
       {
-        "q": "Wo liegt der Alte Venezianische Hafen Chania?",
-        "a": "Der Alte Venezianische Hafen liegt in der Ag. Markou 8, im Herzen der Altstadt von Chania auf Kreta, Griechenland."
+        "q": "Wo steige ich von der Altstadt aus in die Route ein?",
+        "a": "Orientieren Sie sich an der Kuppel der Yali-Moschee. Am Wasser geht es nach Westen zum Fort und nach Osten zu den Werften. Sie können hier in beide Richtungen starten."
       },
       {
-        "q": "Ist der Besuch des Alten Hafens kostenlos?",
-        "a": "Ja. Das Hafengebiet und die Uferpromenade sind öffentliche Räume und ganzjährig rund um die Uhr kostenlos zugänglich."
+        "q": "Brauche ich am Hafen eine Eintrittskarte?",
+        "a": "Der Spaziergang vor den historischen Gebäuden ist kostenlos. Für das Schifffahrtsmuseum am Fort Firkas gelten eigene Eintrittspreise und Einlasszeiten."
+      },
+      {
+        "q": "Von wo passt der ganze Leuchtturm aufs Foto?",
+        "a": "Vom Fort Firkas aus sehen Sie den Turm vom Sockel bis zur Laterne. Gehen Sie in Richtung Yali-Moschee zurück, um auch den geschwungenen Kai ins Bild zu nehmen."
+      },
+      {
+        "q": "Welcher Abschnitt eignet sich mit Kinderwagen?",
+        "a": "Bleiben Sie am inneren Kai auf der Häuserseite. Auf den schmalen, unebenen Abschnitten der Mole lässt sich ein Kinderwagen nur schwer wenden."
+      },
+      {
+        "q": "Wie verbinde ich den Spaziergang mit dem Schifffahrtsmuseum?",
+        "a": "Besuchen Sie zuerst das Museum am Fort, solange noch Einlass ist. Gehen Sie dann zu den Werften und heben Sie den Abstecher über die Mole bis zum Schluss auf."
+      },
+      {
+        "q": "Wo kehre ich bei gesperrter Mole um?",
+        "a": "Gehen Sie vom Neorio Moro wieder in Richtung Werfthallen. Erreicht die Gischt den Kai, weichen Sie in die Straßen hinter dem Hafen aus."
       },
       {
         "q": "Wo kann ich in der Nähe des alten Hafens parken?",
         "a": "Altstadt und Uferpromenade sind Fußgängerzonen mit eingeschränkter Fahrzeugzufahrt. Mehrere städtische Parkplätze liegen am Rand der Altstadt; im Sommer sind sie schnell belegt."
-      },
-      {
-        "q": "Was sind die besten Fotospots am alten Hafen?",
-        "a": "Die bekanntesten Motive sind der ägyptische Leuchtturm am Wellenbrecher, der Ostkai mit den venezianischen Werften (Arsenali) und der westliche Pier für den Sonnenuntergang."
-      },
-      {
-        "q": "Ist der alte Hafen für einen Besuch mit Kindern geeignet?",
-        "a": "Ja. Die Uferpromenade ist eben und gut begehbar, mit viel Platz für Kinderwagen. Achten Sie auf Kinder in der Nähe der ungesicherten Kaimauern und am Wellenbrecher."
       },
       {
         "q": "Kann ich vom Hafen aus eine Bootstour machen?",
@@ -367,7 +381,7 @@
     "items": [
       {
         "name": "Griechische Tourismusorganisation (GNTO)",
-        "url": "https://www.visitgreece.gr/inspirations/the_old_port_area_of_chania/"
+        "url": "https://www.visitgreece.gr/en/inspirations/the-old-port-area-of-chania/"
       },
       {
         "name": "Griechisches Ministerium für Kultur und Sport",
@@ -375,7 +389,7 @@
       },
       {
         "name": "Stadt Chania & Offizielle Tourismusbehörde",
-        "url": "https://www.chaniatourism.gr/"
+        "url": "https://www.chaniatourism.gr/neighborhood/venetian-harbor/"
       },
       {
         "name": "Hafenfonds der Stadt Chania",

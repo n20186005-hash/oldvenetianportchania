@@ -1,5 +1,6 @@
 'use client';
 
+import { Link } from '@/i18n/routing';
 import { useTranslations, useMessages } from 'next-intl';
 
 export default function RouteSection() {
@@ -42,6 +43,9 @@ export default function RouteSection() {
             })}
           </div>
         </div>
+        <Link className="mt-6 inline-block underline" href={{ pathname: '/nearby/[slug]', params: { slug: 'lighthouse' } }}>
+          {t('lighthouse')}
+        </Link>
       </div>
     </section>
   );
