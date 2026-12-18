@@ -221,6 +221,25 @@ export default async function LocaleLayout({
                   });
                 }
 
+                function restoreAnalyticsClient() {
+                  // A resumed tag can keep its client ID in memory after the browser cookie is cleared.
+                  // Use the current shared cookie or create a fresh ID after explicit consent.
+                  var match = document.cookie.match(/(?:^|;\\s*)_ga=GA\\d+\\.\\d+\\.(\\d+\\.\\d+)(?:;|$)/);
+                  var clientId;
+                  if (match) {
+                    clientId = match[1];
+                  } else {
+                    clientId = crypto.getRandomValues(new Uint32Array(1))[0] + '.' + Math.floor(Date.now() / 1000);
+                    var domain = 'oldvenetianportchania.com';
+                    var useSharedDomain = location.hostname === domain || location.hostname === 'www.' + domain;
+                    document.cookie = '_ga=GA1.' + (useSharedDomain ? '2.' : '1.') + clientId +
+                      '; Max-Age=63072000; Path=/; SameSite=Lax' +
+                      (useSharedDomain ? '; Domain=' + domain : '') +
+                      (location.protocol === 'https:' ? '; Secure' : '');
+                  }
+                  window.gtag('set', { client_id: clientId });
+                }
+
                 function setMarketingSignals(marketingAllowed) {
                   if (lastMarketingAllowed === marketingAllowed) return;
                   lastMarketingAllowed = marketingAllowed;
@@ -257,9 +276,12 @@ export default async function LocaleLayout({
                   var analyticsAllowed = Boolean(prefs.analytics);
                   var marketingAllowed = Boolean(prefs.marketing);
 
+                  var resumingTag = analyticsAllowed && window[disableKey] === true && gaReady;
+
                   // Update the existing tag before it can send an unload event.
                   window[disableKey] = !analyticsAllowed;
                   if (analyticsAllowed) {
+                    if (resumingTag) restoreAnalyticsClient();
                     loadGA(marketingAllowed);
                   } else {
                     if (gaScript) {
