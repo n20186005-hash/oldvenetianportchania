@@ -126,33 +126,84 @@ export default async function LocaleLayout({
                 var gaReady = false;
                 var lastMarketingAllowed;
 
-                function shouldBlockAnalyticsRequest(input) {
-                  // The disable flag also applies to uploads that the tag queued before withdrawal.
-                  if (!window[disableKey]) return false;
+                function readConsent() {
+                  try {
+                    return JSON.parse(localStorage.getItem('cookiePrefs') || '{}') || {};
+                  } catch (e) {
+                    return {};
+                  }
+                }
+
+                function analyticsCollector(input) {
                   try {
                     var url = new URL(input instanceof Request ? input.url : input, location.href);
                     var host = url.hostname;
                     var collector = host === 'google-analytics.com' || host.endsWith('.google-analytics.com') ||
                       host === 'www.google.com' || host === 'stats.g.doubleclick.net';
-                    return collector && (url.pathname === '/collect' || url.pathname.endsWith('/collect'));
-                  } catch (e) {
-                    return false;
-                  }
+                    if (collector && (url.pathname === '/collect' || url.pathname.endsWith('/collect'))) return url;
+                  } catch (e) {}
+                  return null;
                 }
 
-                var browserFetch = window.fetch;
-                window.fetch = function(input, init) {
-                  if (shouldBlockAnalyticsRequest(input)) {
-                    return Promise.resolve(new Response(null, { status: 204 }));
+                function updateBodySignal(body, npa) {
+                  if (typeof body === 'string') {
+                    return body.replace(/(^|[&\\n])npa=[^&\\r\\n]*/g, '$1npa=' + npa);
                   }
-                  return browserFetch.call(window, input, init);
+                  if (body instanceof URLSearchParams && body.has('npa')) {
+                    var params = new URLSearchParams(body);
+                    params.set('npa', npa);
+                    return params;
+                  }
+                  return body;
+                }
+
+                // The tag may enqueue a beacon with consent values that change before it sends.
+                var browserFetch = window.fetch;
+
+                async function sendCollectorRequest(url, input, init) {
+                  var request = new Request(input, init);
+                  var body = request.body ? await request.arrayBuffer() : undefined;
+                  var prefs = readConsent();
+                  if (!prefs.analytics) return new Response(null, { status: 204 });
+                  var npa = prefs.marketing ? '0' : '1';
+                  url.searchParams.set('npa', npa);
+                  var contentType = request.headers.get('content-type') || '';
+                  if (body && (contentType.startsWith('text/plain') ||
+                    contentType.startsWith('application/x-www-form-urlencoded'))) {
+                    body = updateBodySignal(new TextDecoder().decode(body), npa);
+                  }
+                  return browserFetch.call(window, url.href, {
+                    method: request.method, headers: request.headers, body: body,
+                    mode: request.mode, credentials: request.credentials, cache: request.cache,
+                    redirect: request.redirect, referrer: request.referrer, referrerPolicy: request.referrerPolicy,
+                    integrity: request.integrity, keepalive: request.keepalive, signal: request.signal
+                  });
+                }
+
+                window.fetch = function(input, init) {
+                  var url = analyticsCollector(input);
+                  if (!url) return browserFetch.call(window, input, init);
+                  var prefs = readConsent();
+                  if (!prefs.analytics) return Promise.resolve(new Response(null, { status: 204 }));
+                  var npa = prefs.marketing ? '0' : '1';
+                  url.searchParams.set('npa', npa);
+                  if (input instanceof Request) return sendCollectorRequest(url, input, init);
+                  if (init && init.body != null) {
+                    init = Object.assign({}, init, { body: updateBodySignal(init.body, npa) });
+                  }
+                  return browserFetch.call(window, url.href, init);
                 };
 
                 if (navigator.sendBeacon) {
                   var browserBeacon = navigator.sendBeacon.bind(navigator);
-                  navigator.sendBeacon = function(url, data) {
-                    if (shouldBlockAnalyticsRequest(url)) return true;
-                    return browserBeacon(url, data);
+                  navigator.sendBeacon = function(input, data) {
+                    var url = analyticsCollector(input);
+                    if (!url) return browserBeacon(input, data);
+                    var prefs = readConsent();
+                    if (!prefs.analytics) return true;
+                    var npa = prefs.marketing ? '0' : '1';
+                    url.searchParams.set('npa', npa);
+                    return browserBeacon(url.href, updateBodySignal(data, npa));
                   };
                 }
 
@@ -202,13 +253,9 @@ export default async function LocaleLayout({
                 }
 
                 function checkConsent() {
-                  var analyticsAllowed = false;
-                  var marketingAllowed = false;
-                  try {
-                    var prefs = JSON.parse(localStorage.getItem('cookiePrefs') || '{}');
-                    analyticsAllowed = Boolean(prefs && prefs.analytics);
-                    marketingAllowed = Boolean(prefs && prefs.marketing);
-                  } catch (e) {}
+                  var prefs = readConsent();
+                  var analyticsAllowed = Boolean(prefs.analytics);
+                  var marketingAllowed = Boolean(prefs.marketing);
 
                   // Update the existing tag before it can send an unload event.
                   window[disableKey] = !analyticsAllowed;
